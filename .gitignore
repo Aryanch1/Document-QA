@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.document-qa-index.json
+.env
+*.log
